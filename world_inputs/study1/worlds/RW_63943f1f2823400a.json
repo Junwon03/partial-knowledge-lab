@@ -1,0 +1,563 @@
+{
+  "world_id": "RW_63943f1f2823400a",
+  "generator_version": "reasoning-world-v1",
+  "seed": 202611240315,
+  "index": 8,
+  "domains": [
+    "division_0",
+    "division_1",
+    "division_2",
+    "division_3"
+  ],
+  "organizations": [
+    {
+      "org": "org_a301d91f3f7382b1",
+      "domain": "division_0",
+      "partner": "org_ce0af0708c25a315"
+    },
+    {
+      "org": "org_ce0af0708c25a315",
+      "domain": "division_0",
+      "partner": "org_e905ef34ba0537bc"
+    },
+    {
+      "org": "org_e905ef34ba0537bc",
+      "domain": "division_0",
+      "partner": "org_a301d91f3f7382b1"
+    },
+    {
+      "org": "org_00ec6d665fa3b8f0",
+      "domain": "division_1",
+      "partner": "org_13b515a9085bfd8b"
+    },
+    {
+      "org": "org_13b515a9085bfd8b",
+      "domain": "division_1",
+      "partner": "org_1329f9e14f1de34f"
+    },
+    {
+      "org": "org_1329f9e14f1de34f",
+      "domain": "division_1",
+      "partner": "org_00ec6d665fa3b8f0"
+    },
+    {
+      "org": "org_3bdc1abea4fd8811",
+      "domain": "division_2",
+      "partner": "org_9438b06b0d26045e"
+    },
+    {
+      "org": "org_9438b06b0d26045e",
+      "domain": "division_2",
+      "partner": "org_89bae9c4ad18a3bc"
+    },
+    {
+      "org": "org_89bae9c4ad18a3bc",
+      "domain": "division_2",
+      "partner": "org_3bdc1abea4fd8811"
+    },
+    {
+      "org": "org_5c762c2e612975cc",
+      "domain": "division_3",
+      "partner": "org_6613d4811edb20a5"
+    },
+    {
+      "org": "org_6613d4811edb20a5",
+      "domain": "division_3",
+      "partner": "org_a857b16c1264557a"
+    },
+    {
+      "org": "org_a857b16c1264557a",
+      "domain": "division_3",
+      "partner": "org_5c762c2e612975cc"
+    }
+  ],
+  "cards": [
+    {
+      "card_id": "RC_50eab3fccadff0cba72532c7",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_89bae9c4ad18a3bc::blocked",
+      "value": true
+    },
+    {
+      "card_id": "RC_c2ccb79222385d9f75f8b3df",
+      "kind": "rule",
+      "domain": "division_2",
+      "stage": "eligible",
+      "operation": "any",
+      "iff": true,
+      "description": "For every organization in this division, eligible is true IFF any input. Inputs: own resource and own permit."
+    },
+    {
+      "card_id": "RC_ac503780068e9c1014e64178",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_6613d4811edb20a5::link_active",
+      "value": false
+    },
+    {
+      "card_id": "RC_749b58d11b4bbb3c32741fef",
+      "kind": "rule",
+      "domain": "division_1",
+      "stage": "authorized",
+      "operation": "unless",
+      "iff": true,
+      "description": "For every organization in this division, authorized is true IFF ready is true AND blocked is explicitly false; blocked overrides ready. Inputs: own ready and NOT own blocked."
+    },
+    {
+      "card_id": "RC_8b5d939ee677a17a78db6c69",
+      "kind": "rule",
+      "domain": "division_1",
+      "stage": "eligible",
+      "operation": "all",
+      "iff": true,
+      "description": "For every organization in this division, eligible is true IFF all inputs. Inputs: own resource and own permit."
+    },
+    {
+      "card_id": "RC_f5942faa198880079f293e41",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_89bae9c4ad18a3bc::permit",
+      "value": true
+    },
+    {
+      "card_id": "RC_b455e2c4102f01bf7c434490",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_89bae9c4ad18a3bc::resource",
+      "value": false
+    },
+    {
+      "card_id": "RC_cd76687c105144667a020a8e",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_1329f9e14f1de34f::link_active",
+      "value": false
+    },
+    {
+      "card_id": "RC_d7be82304b57fce909080970",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_9438b06b0d26045e::permit",
+      "value": true
+    },
+    {
+      "card_id": "RC_d46309f2af813ede78b8e196",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_a301d91f3f7382b1::link_active",
+      "value": true
+    },
+    {
+      "card_id": "RC_8ea64962b82844042ceb1a22",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_3bdc1abea4fd8811::link_active",
+      "value": true
+    },
+    {
+      "card_id": "RC_328547909bed2ab037d9b416",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_6613d4811edb20a5::resource",
+      "value": true
+    },
+    {
+      "card_id": "RC_99b6cf7f24a4b3a55aafe812",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_3bdc1abea4fd8811::blocked",
+      "value": true
+    },
+    {
+      "card_id": "RC_0279c29cab0b9ea08294a464",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_e905ef34ba0537bc::blocked",
+      "value": false
+    },
+    {
+      "card_id": "RC_975dbdf01fb0fa03b4ec1c8f",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_ce0af0708c25a315::resource",
+      "value": true
+    },
+    {
+      "card_id": "RC_c3e248a98f1731736d852b72",
+      "kind": "rule",
+      "domain": "division_1",
+      "stage": "ready",
+      "operation": "any",
+      "iff": true,
+      "description": "For every organization in this division, ready is true IFF any input. Inputs: own route and partner eligible."
+    },
+    {
+      "card_id": "RC_69e24fee86005d446ed85021",
+      "kind": "rule",
+      "domain": "division_2",
+      "stage": "route",
+      "operation": "any",
+      "iff": true,
+      "description": "For every organization in this division, route is true IFF any input. Inputs: own eligible and own link_active."
+    },
+    {
+      "card_id": "RC_62db9fbbb3bb4ea8fc570304",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_13b515a9085bfd8b::permit",
+      "value": true
+    },
+    {
+      "card_id": "RC_bd89d40fbc18ebbdcd3273fb",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_a857b16c1264557a::link_active",
+      "value": true
+    },
+    {
+      "card_id": "RC_a11538f58c92de56bb4b2804",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_5c762c2e612975cc::permit",
+      "value": false
+    },
+    {
+      "card_id": "RC_5dc636264a648fa9560cc680",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_ce0af0708c25a315::permit",
+      "value": false
+    },
+    {
+      "card_id": "RC_c08c5a6350b4bc80bbbcb981",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_9438b06b0d26045e::resource",
+      "value": false
+    },
+    {
+      "card_id": "RC_5ea5b144da8400ae62f9ae5d",
+      "kind": "rule",
+      "domain": "division_3",
+      "stage": "eligible",
+      "operation": "any",
+      "iff": true,
+      "description": "For every organization in this division, eligible is true IFF any input. Inputs: own resource and own permit."
+    },
+    {
+      "card_id": "RC_1932602a01cd0be63d2331ab",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_1329f9e14f1de34f::permit",
+      "value": true
+    },
+    {
+      "card_id": "RC_0bdda7a3a1435f3256e6b338",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_1329f9e14f1de34f::blocked",
+      "value": false
+    },
+    {
+      "card_id": "RC_af804b955f1145b81d510643",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_13b515a9085bfd8b::link_active",
+      "value": false
+    },
+    {
+      "card_id": "RC_5cb74f409fae179473aa5e45",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_13b515a9085bfd8b::blocked",
+      "value": true
+    },
+    {
+      "card_id": "RC_af3b2790f4308cd9a6d325c4",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_3bdc1abea4fd8811::permit",
+      "value": false
+    },
+    {
+      "card_id": "RC_cb18f45b663eccead5a42bf1",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_00ec6d665fa3b8f0::blocked",
+      "value": true
+    },
+    {
+      "card_id": "RC_d54527122941eae5d34418ff",
+      "kind": "rule",
+      "domain": "division_0",
+      "stage": "route",
+      "operation": "all",
+      "iff": true,
+      "description": "For every organization in this division, route is true IFF all inputs. Inputs: own eligible and own link_active."
+    },
+    {
+      "card_id": "RC_19b14914467e82141687d89a",
+      "kind": "rule",
+      "domain": "division_2",
+      "stage": "ready",
+      "operation": "all",
+      "iff": true,
+      "description": "For every organization in this division, ready is true IFF all inputs. Inputs: own route and partner eligible."
+    },
+    {
+      "card_id": "RC_c916a9d0cfc99dac5df6082e",
+      "kind": "rule",
+      "domain": "division_3",
+      "stage": "ready",
+      "operation": "any",
+      "iff": true,
+      "description": "For every organization in this division, ready is true IFF any input. Inputs: own route and partner eligible."
+    },
+    {
+      "card_id": "RC_c9f66b6f365b5f34c0874628",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_6613d4811edb20a5::permit",
+      "value": false
+    },
+    {
+      "card_id": "RC_24b0dede1dc6e8403b00df02",
+      "kind": "rule",
+      "domain": "division_0",
+      "stage": "authorized",
+      "operation": "unless",
+      "iff": true,
+      "description": "For every organization in this division, authorized is true IFF ready is true AND blocked is explicitly false; blocked overrides ready. Inputs: own ready and NOT own blocked."
+    },
+    {
+      "card_id": "RC_797d02a967fd2d48e4bbffdd",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_00ec6d665fa3b8f0::link_active",
+      "value": false
+    },
+    {
+      "card_id": "RC_62f6b3028cc52c414cd04d27",
+      "kind": "rule",
+      "domain": "division_3",
+      "stage": "authorized",
+      "operation": "unless",
+      "iff": true,
+      "description": "For every organization in this division, authorized is true IFF ready is true AND blocked is explicitly false; blocked overrides ready. Inputs: own ready and NOT own blocked."
+    },
+    {
+      "card_id": "RC_2fd5e3a128186ad99c760d45",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_89bae9c4ad18a3bc::link_active",
+      "value": false
+    },
+    {
+      "card_id": "RC_edb3847a1f6b5887d8de35c8",
+      "kind": "rule",
+      "domain": "division_3",
+      "stage": "route",
+      "operation": "any",
+      "iff": true,
+      "description": "For every organization in this division, route is true IFF any input. Inputs: own eligible and own link_active."
+    },
+    {
+      "card_id": "RC_fbd8a6eb9a7e510c1fbcd119",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_9438b06b0d26045e::link_active",
+      "value": true
+    },
+    {
+      "card_id": "RC_ae32b5f43acdb7ffc9163707",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_a857b16c1264557a::blocked",
+      "value": true
+    },
+    {
+      "card_id": "RC_471ccaf552d015915672c803",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_9438b06b0d26045e::blocked",
+      "value": true
+    },
+    {
+      "card_id": "RC_abd7fd1dd0b635c442d4805c",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_ce0af0708c25a315::link_active",
+      "value": true
+    },
+    {
+      "card_id": "RC_786e9d30b9de247edbacf8b3",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_00ec6d665fa3b8f0::permit",
+      "value": true
+    },
+    {
+      "card_id": "RC_274aaa07d3d6d0a94db1c6f4",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_1329f9e14f1de34f::resource",
+      "value": false
+    },
+    {
+      "card_id": "RC_6fdd1041f7570aa150e358f7",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_a301d91f3f7382b1::blocked",
+      "value": false
+    },
+    {
+      "card_id": "RC_fdd44d584b212a0076a4c61a",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_ce0af0708c25a315::blocked",
+      "value": true
+    },
+    {
+      "card_id": "RC_36f25822443de235125f70ce",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_00ec6d665fa3b8f0::resource",
+      "value": true
+    },
+    {
+      "card_id": "RC_cd539900f674a61854873cf6",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_a857b16c1264557a::resource",
+      "value": true
+    },
+    {
+      "card_id": "RC_40f93e9d8eed3643fc6e4d67",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_e905ef34ba0537bc::link_active",
+      "value": false
+    },
+    {
+      "card_id": "RC_2693290f2472cc22ccba0274",
+      "kind": "fact",
+      "domain": "division_2",
+      "atom": "org_3bdc1abea4fd8811::resource",
+      "value": false
+    },
+    {
+      "card_id": "RC_efe48140ac0d571b86f9b8b2",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_5c762c2e612975cc::link_active",
+      "value": false
+    },
+    {
+      "card_id": "RC_15d6f04704c58aa87d177813",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_a857b16c1264557a::permit",
+      "value": true
+    },
+    {
+      "card_id": "RC_1d86c7200d0d286a8e654345",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_e905ef34ba0537bc::resource",
+      "value": true
+    },
+    {
+      "card_id": "RC_c8b582ef805b35356d269f2d",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_5c762c2e612975cc::blocked",
+      "value": true
+    },
+    {
+      "card_id": "RC_deb475841ec5fb12be2ba2d7",
+      "kind": "rule",
+      "domain": "division_2",
+      "stage": "authorized",
+      "operation": "unless",
+      "iff": true,
+      "description": "For every organization in this division, authorized is true IFF ready is true AND blocked is explicitly false; blocked overrides ready. Inputs: own ready and NOT own blocked."
+    },
+    {
+      "card_id": "RC_34d1cea3d96cad14ddef6c9e",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_5c762c2e612975cc::resource",
+      "value": false
+    },
+    {
+      "card_id": "RC_d8b2cbf4b5dac63c3df1e745",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_a301d91f3f7382b1::permit",
+      "value": false
+    },
+    {
+      "card_id": "RC_8ae9244c38bb945eb203e1e9",
+      "kind": "rule",
+      "domain": "division_1",
+      "stage": "route",
+      "operation": "all",
+      "iff": true,
+      "description": "For every organization in this division, route is true IFF all inputs. Inputs: own eligible and own link_active."
+    },
+    {
+      "card_id": "RC_b0f41e831ee3233cf62ffad3",
+      "kind": "fact",
+      "domain": "division_3",
+      "atom": "org_6613d4811edb20a5::blocked",
+      "value": false
+    },
+    {
+      "card_id": "RC_40d6cd3ef2988d692d70c901",
+      "kind": "rule",
+      "domain": "division_0",
+      "stage": "eligible",
+      "operation": "any",
+      "iff": true,
+      "description": "For every organization in this division, eligible is true IFF any input. Inputs: own resource and own permit."
+    },
+    {
+      "card_id": "RC_ebc34d886fb80aa3a611db22",
+      "kind": "fact",
+      "domain": "division_1",
+      "atom": "org_13b515a9085bfd8b::resource",
+      "value": false
+    },
+    {
+      "card_id": "RC_3516d44672dee43525226197",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_a301d91f3f7382b1::resource",
+      "value": true
+    },
+    {
+      "card_id": "RC_8931ac1d3520bb95f416038c",
+      "kind": "rule",
+      "domain": "division_0",
+      "stage": "ready",
+      "operation": "all",
+      "iff": true,
+      "description": "For every organization in this division, ready is true IFF all inputs. Inputs: own route and partner eligible."
+    },
+    {
+      "card_id": "RC_bdb2edd844142c58017a1dd5",
+      "kind": "fact",
+      "domain": "division_0",
+      "atom": "org_e905ef34ba0537bc::permit",
+      "value": false
+    }
+  ],
+  "card_counts": {
+    "facts": 48,
+    "rules": 16,
+    "total": 64
+  },
+  "semantics": "Open world. Explicit Boolean facts. Each disclosed rule is an iff definition. Missing is not false.",
+  "unmodeled_predicate": "external_review"
+}

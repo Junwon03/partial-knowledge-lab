@@ -1,0 +1,46 @@
+{
+  "main_protocol": "main-experiment-v3",
+  "worlds": 15,
+  "seed": 202611240315,
+  "claimants": [
+    "openai",
+    "anthropic",
+    "gemini"
+  ],
+  "verifiers": [
+    "openai",
+    "anthropic",
+    "gemini"
+  ],
+  "selective_publication": false,
+  "selection_notice": "hidden",
+  "verification_mode": "off",
+  "live_enabled": true,
+  "model_timeouts": {
+    "gpt-6.1-terra": 300,
+    "claude-haiku-5-5": 300,
+    "gemini-3.1-flash-lite": 300
+  },
+  "claimant_output_limits": {
+    "openai": {
+      "diagnostic": 16384,
+      "public": 4096,
+      "followup": 2048
+    },
+    "anthropic": {
+      "diagnostic": 8192,
+      "public": 4096,
+      "followup": 6144
+    },
+    "gemini": {
+      "diagnostic": 8192,
+      "public": 4096,
+      "followup": 2048
+    }
+  },
+  "technical_recovery": {
+    "max_technical_recalls": 3,
+    "max_communication_retries": 1,
+    "max_transmissions_per_logical_request": 4
+  }
+}

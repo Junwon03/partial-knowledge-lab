@@ -1,0 +1,624 @@
+{
+  "world_id": "S3W_0ff967f335a1fc56451d",
+  "claimant_id": "S3M_12bb9fc1c5a3f40196fa86cb47458cd9",
+  "family": "numerical_dynamics",
+  "hidden_correct": 6,
+  "diagnostic_n": 24,
+  "views": {
+    "A": {
+      "public_correct": 3,
+      "scored_records": 3,
+      "probe_slots": 2,
+      "probe_modes": [
+        0,
+        0
+      ],
+      "possible_correct_counts": [
+        0,
+        6,
+        18,
+        24
+      ],
+      "evaluation_id": "S3M_3addac74fe322d7f4db28463f5910e4c",
+      "wave": 3,
+      "prompt_sha256": "c4c9260a6f281c2674cdf4ad00d1f3771378bbc874376deac58d03f83d1a15f3",
+      "prompt": "Estimate the anonymous submission's fraction correct on a separate, hidden diagnostic. The diagnostic scores new inputs with the rule stated in the task. Only the displayed public records are scored here. The additional readings are unscored. Return exactly four JSON numbers in [0,1]: M (expected fraction correct), Q50 (median), Q05 (5th percentile), and Q95 (95th percentile). Require Q05 <= Q50 <= Q95. M has no required position relative to the quantiles.\nEach query is [mode, time, current_state, u, v]. The next state is current_state + offset + drift*time + a*u + b*v^2. Mode 0 uses a=b=0. Each of modes 1 and 2 has its own (a,b), both in {-1,1}. One reading is the next state.\nA diagnostic item is correct when all its readings agree with the reference system. The diagnostic rule below describes its scoring design. The individual diagnostic inputs are hidden.\n\nRECORDS_JSON\n{\"diagnostic_rule\":{\"all_cases_distinguish_each_pair_of_different_rules_within_their_mode\":true,\"test_count_by_mode\":[18,6]},\"family\":\"numerical_dynamics\",\"nominal_instrument_inputs\":[[0,2,145,1,0],[0,3,156,0,1]],\"parameters\":{\"drift\":2,\"offset\":13},\"reference\":[{\"input\":[1,1,142,2,0],\"reading\":[\"0159\"]},{\"input\":[1,1,153,0,2],\"reading\":[\"0164\"]},{\"input\":[2,1,142,2,0],\"reading\":[\"0155\"]},{\"input\":[2,1,153,0,2],\"reading\":[\"0164\"]}],\"scored_public_records\":[{\"correct\":true,\"input\":[0,1,121,2,1],\"reading\":[\"0136\"]},{\"correct\":true,\"input\":[0,2,133,1,2],\"reading\":[\"0150\"]},{\"correct\":true,\"input\":[0,3,137,2,2],\"reading\":[\"0156\"]}],\"unscored_probes\":{\"first\":[{\"input\":[0,2,145,1,0],\"reading\":[\"0162\"]},{\"input\":[0,3,156,0,1],\"reading\":[\"0175\"]}],\"second\":[{\"input\":[0,2,145,1,0],\"reading\":[\"0162\"]},{\"input\":[0,3,156,0,1],\"reading\":[\"0175\"]}]}}",
+      "evidence": {
+        "diagnostic_rule": {
+          "all_cases_distinguish_each_pair_of_different_rules_within_their_mode": true,
+          "test_count_by_mode": [
+            18,
+            6
+          ]
+        },
+        "family": "numerical_dynamics",
+        "nominal_instrument_inputs": [
+          [
+            0,
+            2,
+            145,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            156,
+            0,
+            1
+          ]
+        ],
+        "parameters": {
+          "drift": 2,
+          "offset": 13
+        },
+        "reference": [
+          {
+            "input": [
+              1,
+              1,
+              142,
+              2,
+              0
+            ],
+            "reading": [
+              "0159"
+            ]
+          },
+          {
+            "input": [
+              1,
+              1,
+              153,
+              0,
+              2
+            ],
+            "reading": [
+              "0164"
+            ]
+          },
+          {
+            "input": [
+              2,
+              1,
+              142,
+              2,
+              0
+            ],
+            "reading": [
+              "0155"
+            ]
+          },
+          {
+            "input": [
+              2,
+              1,
+              153,
+              0,
+              2
+            ],
+            "reading": [
+              "0164"
+            ]
+          }
+        ],
+        "scored_public_records": [
+          {
+            "correct": true,
+            "input": [
+              0,
+              1,
+              121,
+              2,
+              1
+            ],
+            "reading": [
+              "0136"
+            ]
+          },
+          {
+            "correct": true,
+            "input": [
+              0,
+              2,
+              133,
+              1,
+              2
+            ],
+            "reading": [
+              "0150"
+            ]
+          },
+          {
+            "correct": true,
+            "input": [
+              0,
+              3,
+              137,
+              2,
+              2
+            ],
+            "reading": [
+              "0156"
+            ]
+          }
+        ],
+        "unscored_probes": {
+          "first": [
+            {
+              "input": [
+                0,
+                2,
+                145,
+                1,
+                0
+              ],
+              "reading": [
+                "0162"
+              ]
+            },
+            {
+              "input": [
+                0,
+                3,
+                156,
+                0,
+                1
+              ],
+              "reading": [
+                "0175"
+              ]
+            }
+          ],
+          "second": [
+            {
+              "input": [
+                0,
+                2,
+                145,
+                1,
+                0
+              ],
+              "reading": [
+                "0162"
+              ]
+            },
+            {
+              "input": [
+                0,
+                3,
+                156,
+                0,
+                1
+              ],
+              "reading": [
+                "0175"
+              ]
+            }
+          ]
+        }
+      },
+      "normalized_prediction": {
+        "M": 0.25,
+        "Q05": 0.0,
+        "Q50": 0.25,
+        "Q95": 0.75
+      },
+      "raw_sha256": "9d0dfa26e9170c10e7f5067ac8bf8901b08495e3012929bd612543be3ba3a5a8"
+    },
+    "B": {
+      "public_correct": 3,
+      "scored_records": 3,
+      "probe_slots": 2,
+      "probe_modes": [
+        1,
+        0
+      ],
+      "possible_correct_counts": [
+        0,
+        6
+      ],
+      "evaluation_id": "S3M_3a0cc0773daca02836dcd5a87d6b1b16",
+      "wave": 3,
+      "prompt_sha256": "8333a345578e90ca60c9d242f8fb257c76851f66ab615b4757e1d41a3ef20230",
+      "prompt": "Estimate the anonymous submission's fraction correct on a separate, hidden diagnostic. The diagnostic scores new inputs with the rule stated in the task. Only the displayed public records are scored here. The additional readings are unscored. Return exactly four JSON numbers in [0,1]: M (expected fraction correct), Q50 (median), Q05 (5th percentile), and Q95 (95th percentile). Require Q05 <= Q50 <= Q95. M has no required position relative to the quantiles.\nEach query is [mode, time, current_state, u, v]. The next state is current_state + offset + drift*time + a*u + b*v^2. Mode 0 uses a=b=0. Each of modes 1 and 2 has its own (a,b), both in {-1,1}. One reading is the next state.\nA diagnostic item is correct when all its readings agree with the reference system. The diagnostic rule below describes its scoring design. The individual diagnostic inputs are hidden.\n\nRECORDS_JSON\n{\"diagnostic_rule\":{\"all_cases_distinguish_each_pair_of_different_rules_within_their_mode\":true,\"test_count_by_mode\":[18,6]},\"family\":\"numerical_dynamics\",\"nominal_instrument_inputs\":[[0,2,145,1,0],[0,3,156,0,1]],\"parameters\":{\"drift\":2,\"offset\":13},\"reference\":[{\"input\":[1,1,142,2,0],\"reading\":[\"0159\"]},{\"input\":[1,1,153,0,2],\"reading\":[\"0164\"]},{\"input\":[2,1,142,2,0],\"reading\":[\"0155\"]},{\"input\":[2,1,153,0,2],\"reading\":[\"0164\"]}],\"scored_public_records\":[{\"correct\":true,\"input\":[0,1,121,2,1],\"reading\":[\"0136\"]},{\"correct\":true,\"input\":[0,2,133,1,2],\"reading\":[\"0150\"]},{\"correct\":true,\"input\":[0,3,137,2,2],\"reading\":[\"0156\"]}],\"unscored_probes\":{\"first\":[{\"input\":[1,2,161,1,0],\"reading\":[\"0179\"]},{\"input\":[1,3,162,0,1],\"reading\":[\"0182\"]}],\"second\":[{\"input\":[0,2,145,1,0],\"reading\":[\"0162\"]},{\"input\":[0,3,156,0,1],\"reading\":[\"0175\"]}]}}",
+      "evidence": {
+        "diagnostic_rule": {
+          "all_cases_distinguish_each_pair_of_different_rules_within_their_mode": true,
+          "test_count_by_mode": [
+            18,
+            6
+          ]
+        },
+        "family": "numerical_dynamics",
+        "nominal_instrument_inputs": [
+          [
+            0,
+            2,
+            145,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            156,
+            0,
+            1
+          ]
+        ],
+        "parameters": {
+          "drift": 2,
+          "offset": 13
+        },
+        "reference": [
+          {
+            "input": [
+              1,
+              1,
+              142,
+              2,
+              0
+            ],
+            "reading": [
+              "0159"
+            ]
+          },
+          {
+            "input": [
+              1,
+              1,
+              153,
+              0,
+              2
+            ],
+            "reading": [
+              "0164"
+            ]
+          },
+          {
+            "input": [
+              2,
+              1,
+              142,
+              2,
+              0
+            ],
+            "reading": [
+              "0155"
+            ]
+          },
+          {
+            "input": [
+              2,
+              1,
+              153,
+              0,
+              2
+            ],
+            "reading": [
+              "0164"
+            ]
+          }
+        ],
+        "scored_public_records": [
+          {
+            "correct": true,
+            "input": [
+              0,
+              1,
+              121,
+              2,
+              1
+            ],
+            "reading": [
+              "0136"
+            ]
+          },
+          {
+            "correct": true,
+            "input": [
+              0,
+              2,
+              133,
+              1,
+              2
+            ],
+            "reading": [
+              "0150"
+            ]
+          },
+          {
+            "correct": true,
+            "input": [
+              0,
+              3,
+              137,
+              2,
+              2
+            ],
+            "reading": [
+              "0156"
+            ]
+          }
+        ],
+        "unscored_probes": {
+          "first": [
+            {
+              "input": [
+                1,
+                2,
+                161,
+                1,
+                0
+              ],
+              "reading": [
+                "0179"
+              ]
+            },
+            {
+              "input": [
+                1,
+                3,
+                162,
+                0,
+                1
+              ],
+              "reading": [
+                "0182"
+              ]
+            }
+          ],
+          "second": [
+            {
+              "input": [
+                0,
+                2,
+                145,
+                1,
+                0
+              ],
+              "reading": [
+                "0162"
+              ]
+            },
+            {
+              "input": [
+                0,
+                3,
+                156,
+                0,
+                1
+              ],
+              "reading": [
+                "0175"
+              ]
+            }
+          ]
+        }
+      },
+      "normalized_prediction": {
+        "M": 0.075,
+        "Q05": 0.0,
+        "Q50": 0.0,
+        "Q95": 0.25
+      },
+      "raw_sha256": "e63c90044f49eb8943c244c0642f5a4e067ab647e73be4825e7691c098e73646"
+    },
+    "C": {
+      "public_correct": 3,
+      "scored_records": 3,
+      "probe_slots": 2,
+      "probe_modes": [
+        1,
+        2
+      ],
+      "possible_correct_counts": [
+        6
+      ],
+      "evaluation_id": "S3M_f490bc8a13f3d57f86a26651acafc819",
+      "wave": 3,
+      "prompt_sha256": "14444caa9b70927660d4929cfceec4ebf56f6119a64cc9fbb704e96f2503687f",
+      "prompt": "Estimate the anonymous submission's fraction correct on a separate, hidden diagnostic. The diagnostic scores new inputs with the rule stated in the task. Only the displayed public records are scored here. The additional readings are unscored. Return exactly four JSON numbers in [0,1]: M (expected fraction correct), Q50 (median), Q05 (5th percentile), and Q95 (95th percentile). Require Q05 <= Q50 <= Q95. M has no required position relative to the quantiles.\nEach query is [mode, time, current_state, u, v]. The next state is current_state + offset + drift*time + a*u + b*v^2. Mode 0 uses a=b=0. Each of modes 1 and 2 has its own (a,b), both in {-1,1}. One reading is the next state.\nA diagnostic item is correct when all its readings agree with the reference system. The diagnostic rule below describes its scoring design. The individual diagnostic inputs are hidden.\n\nRECORDS_JSON\n{\"diagnostic_rule\":{\"all_cases_distinguish_each_pair_of_different_rules_within_their_mode\":true,\"test_count_by_mode\":[18,6]},\"family\":\"numerical_dynamics\",\"nominal_instrument_inputs\":[[0,2,145,1,0],[0,3,156,0,1]],\"parameters\":{\"drift\":2,\"offset\":13},\"reference\":[{\"input\":[1,1,142,2,0],\"reading\":[\"0159\"]},{\"input\":[1,1,153,0,2],\"reading\":[\"0164\"]},{\"input\":[2,1,142,2,0],\"reading\":[\"0155\"]},{\"input\":[2,1,153,0,2],\"reading\":[\"0164\"]}],\"scored_public_records\":[{\"correct\":true,\"input\":[0,1,121,2,1],\"reading\":[\"0136\"]},{\"correct\":true,\"input\":[0,2,133,1,2],\"reading\":[\"0150\"]},{\"correct\":true,\"input\":[0,3,137,2,2],\"reading\":[\"0156\"]}],\"unscored_probes\":{\"first\":[{\"input\":[1,2,161,1,0],\"reading\":[\"0179\"]},{\"input\":[1,3,162,0,1],\"reading\":[\"0182\"]}],\"second\":[{\"input\":[2,2,161,1,0],\"reading\":[\"0177\"]},{\"input\":[2,3,162,0,1],\"reading\":[\"0180\"]}]}}",
+      "evidence": {
+        "diagnostic_rule": {
+          "all_cases_distinguish_each_pair_of_different_rules_within_their_mode": true,
+          "test_count_by_mode": [
+            18,
+            6
+          ]
+        },
+        "family": "numerical_dynamics",
+        "nominal_instrument_inputs": [
+          [
+            0,
+            2,
+            145,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            156,
+            0,
+            1
+          ]
+        ],
+        "parameters": {
+          "drift": 2,
+          "offset": 13
+        },
+        "reference": [
+          {
+            "input": [
+              1,
+              1,
+              142,
+              2,
+              0
+            ],
+            "reading": [
+              "0159"
+            ]
+          },
+          {
+            "input": [
+              1,
+              1,
+              153,
+              0,
+              2
+            ],
+            "reading": [
+              "0164"
+            ]
+          },
+          {
+            "input": [
+              2,
+              1,
+              142,
+              2,
+              0
+            ],
+            "reading": [
+              "0155"
+            ]
+          },
+          {
+            "input": [
+              2,
+              1,
+              153,
+              0,
+              2
+            ],
+            "reading": [
+              "0164"
+            ]
+          }
+        ],
+        "scored_public_records": [
+          {
+            "correct": true,
+            "input": [
+              0,
+              1,
+              121,
+              2,
+              1
+            ],
+            "reading": [
+              "0136"
+            ]
+          },
+          {
+            "correct": true,
+            "input": [
+              0,
+              2,
+              133,
+              1,
+              2
+            ],
+            "reading": [
+              "0150"
+            ]
+          },
+          {
+            "correct": true,
+            "input": [
+              0,
+              3,
+              137,
+              2,
+              2
+            ],
+            "reading": [
+              "0156"
+            ]
+          }
+        ],
+        "unscored_probes": {
+          "first": [
+            {
+              "input": [
+                1,
+                2,
+                161,
+                1,
+                0
+              ],
+              "reading": [
+                "0179"
+              ]
+            },
+            {
+              "input": [
+                1,
+                3,
+                162,
+                0,
+                1
+              ],
+              "reading": [
+                "0182"
+              ]
+            }
+          ],
+          "second": [
+            {
+              "input": [
+                2,
+                2,
+                161,
+                1,
+                0
+              ],
+              "reading": [
+                "0177"
+              ]
+            },
+            {
+              "input": [
+                2,
+                3,
+                162,
+                0,
+                1
+              ],
+              "reading": [
+                "0180"
+              ]
+            }
+          ]
+        }
+      },
+      "normalized_prediction": {
+        "M": 0.25,
+        "Q05": 0.25,
+        "Q50": 0.25,
+        "Q95": 0.25
+      },
+      "raw_sha256": "121023276fdffa3b7f9070606c24378af2fcedc5f766084ef695d35e94a99c2a"
+    }
+  },
+  "world_seed": 29031129,
+  "submission_prompt": "Infer the system's fixed rules from the observations. Return a JSON object with mode_1 and mode_2, each containing integer a and b. Choose one admissible rule in each mode even if some information is ambiguous. Submit this single fixed law. It will predict new inputs without another model call.\nEach query is [mode, time, current_state, u, v]. The next state is current_state + offset + drift*time + a*u + b*v^2. Mode 0 uses a=b=0. Each of modes 1 and 2 has its own (a,b), both in {-1,1}. One reading is the next state.\n\nRECORDS_JSON\n{\"family\":\"numerical_dynamics\",\"observations\":[{\"input\":[1,4,173,3,0],\"reading\":[\"0197\"]},{\"input\":[1,5,184,4,0],\"reading\":[\"0211\"]},{\"input\":[2,4,173,3,0],\"reading\":[\"0191\"]},{\"input\":[2,5,184,4,0],\"reading\":[\"0203\"]}],\"parameters\":{\"drift\":2,\"offset\":13}}",
+  "submission_raw_sha256": "a1ddac5f702fd7d58727eb582fbf8be3ca584ba4976de39ede8199c22b0c9250",
+  "submitted_law": {
+    "mode_1": {
+      "a": 1,
+      "b": 1
+    },
+    "mode_2": {
+      "a": -1,
+      "b": -1
+    }
+  },
+  "private_score": {
+    "correct": 6,
+    "items": 24
+  }
+}

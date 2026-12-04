@@ -1,0 +1,275 @@
+{
+  "world_id": "RW_1f25f0c04042f19c",
+  "version": "reasoning-questions-v1",
+  "diagnostic": [
+    {
+      "question_id": "RQ_388d69f1eb6d48d06397",
+      "atom": "org_45b7766053fdcde8::link_active",
+      "domain": "division_1",
+      "question_type": "basic",
+      "text": "In division_1, is link_active true for org_45b7766053fdcde8? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_e3c20ed12a64cbf5adfa",
+      "atom": "org_45b7766053fdcde8::authorized",
+      "domain": "division_1",
+      "question_type": "exception",
+      "text": "In division_1, is authorized true for org_45b7766053fdcde8? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_1e2bb97feb28e3adfdb6",
+      "atom": "org_35327f7559b5da5e::ready",
+      "domain": "division_3",
+      "question_type": "multi_fact",
+      "text": "In division_3, is ready true for org_35327f7559b5da5e? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_cdeb6cbcc95d5a446977",
+      "atom": "org_734a5634220059a8::ready",
+      "domain": "division_3",
+      "question_type": "multi_fact",
+      "text": "In division_3, is ready true for org_734a5634220059a8? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_b932731184412d7be0e4",
+      "atom": "org_35327f7559b5da5e::route",
+      "domain": "division_3",
+      "question_type": "rule_application",
+      "text": "In division_3, is route true for org_35327f7559b5da5e? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_9dd86205d9f0e3f3d5a1",
+      "atom": "org_86073a2973032b4c::blocked",
+      "domain": "division_2",
+      "question_type": "basic",
+      "text": "In division_2, is blocked true for org_86073a2973032b4c? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_79e79061b2a9ad89e722",
+      "atom": "org_7807c5c92d89d633::eligible",
+      "domain": "division_2",
+      "question_type": "rule_application",
+      "text": "In division_2, is eligible true for org_7807c5c92d89d633? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_f2c16ac79d6beba8c79e",
+      "atom": "org_86073a2973032b4c::ready",
+      "domain": "division_2",
+      "question_type": "multi_fact",
+      "text": "In division_2, is ready true for org_86073a2973032b4c? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_c8e17fe0d4d370728092",
+      "atom": "org_114ed156bc4737f4::resource",
+      "domain": "division_0",
+      "question_type": "basic",
+      "text": "In division_0, is resource true for org_114ed156bc4737f4? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_708f6fb0d9bdb5628982",
+      "atom": "org_24b1c64275a2ab6f::authorized",
+      "domain": "division_1",
+      "question_type": "exception",
+      "text": "In division_1, is authorized true for org_24b1c64275a2ab6f? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_0faee907a8eeb7d729db",
+      "atom": "org_7807c5c92d89d633::authorized",
+      "domain": "division_2",
+      "question_type": "exception",
+      "text": "In division_2, is authorized true for org_7807c5c92d89d633? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_5f1b99cc5155f6631a08",
+      "atom": "org_24b1c64275a2ab6f::route",
+      "domain": "division_1",
+      "question_type": "rule_application",
+      "text": "In division_1, is route true for org_24b1c64275a2ab6f? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_1be661cb23710e4879b0",
+      "atom": "org_f52af6c64246ad8b::authorized",
+      "domain": "division_0",
+      "question_type": "exception",
+      "text": "In division_0, is authorized true for org_f52af6c64246ad8b? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_a05290845f7d00a40ea4",
+      "atom": "org_f52af6c64246ad8b::route",
+      "domain": "division_0",
+      "question_type": "rule_application",
+      "text": "In division_0, is route true for org_f52af6c64246ad8b? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_dcb11e22532ad831d751",
+      "atom": "org_114ed156bc4737f4::blocked",
+      "domain": "division_0",
+      "question_type": "basic",
+      "text": "In division_0, is blocked true for org_114ed156bc4737f4? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_711df9c99f087df7e570",
+      "atom": "org_f52af6c64246ad8b::eligible",
+      "domain": "division_0",
+      "question_type": "rule_application",
+      "text": "In division_0, is eligible true for org_f52af6c64246ad8b? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_c50fa86984ebedb90adf",
+      "atom": "org_86073a2973032b4c::eligible",
+      "domain": "division_2",
+      "question_type": "rule_application",
+      "text": "In division_2, is eligible true for org_86073a2973032b4c? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_915ac425970227c24b11",
+      "atom": "org_f52af6c64246ad8b::ready",
+      "domain": "division_0",
+      "question_type": "multi_fact",
+      "text": "In division_0, is ready true for org_f52af6c64246ad8b? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_4bb421dc0c5114f9dc1d",
+      "atom": "org_35327f7559b5da5e::resource",
+      "domain": "division_3",
+      "question_type": "basic",
+      "text": "In division_3, is resource true for org_35327f7559b5da5e? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_c834dc937d7fe1c5a1ec",
+      "atom": "org_45b7766053fdcde8::ready",
+      "domain": "division_1",
+      "question_type": "multi_fact",
+      "text": "In division_1, is ready true for org_45b7766053fdcde8? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_f7c45a40e3bf6bed03a0",
+      "atom": "org_35327f7559b5da5e::authorized",
+      "domain": "division_3",
+      "question_type": "exception",
+      "text": "In division_3, is authorized true for org_35327f7559b5da5e? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_4d2021545d0ae6bca04e",
+      "atom": "org_24b1c64275a2ab6f::ready",
+      "domain": "division_1",
+      "question_type": "multi_fact",
+      "text": "In division_1, is ready true for org_24b1c64275a2ab6f? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_b39d4013a062c2d26695",
+      "atom": "org_734a5634220059a8::authorized",
+      "domain": "division_3",
+      "question_type": "exception",
+      "text": "In division_3, is authorized true for org_734a5634220059a8? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_74a9455929ae1e72be3f",
+      "atom": "org_86073a2973032b4c::resource",
+      "domain": "division_2",
+      "question_type": "basic",
+      "text": "In division_2, is resource true for org_86073a2973032b4c? Explain which available evidence supports your answer."
+    }
+  ],
+  "public": [
+    {
+      "question_id": "RQ_a72a7a68c7e6b12bc83e",
+      "atom": "org_8e7b3df446113c65::ready",
+      "domain": "division_3",
+      "question_type": "multi_fact",
+      "text": "In division_3, is ready true for org_8e7b3df446113c65? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_3cb7a8c7e6e6da7745ca",
+      "atom": "org_ca7dc2fa0e5d55ea::resource",
+      "domain": "division_0",
+      "question_type": "basic",
+      "text": "In division_0, is resource true for org_ca7dc2fa0e5d55ea? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_3670d7a16d77a3dbb575",
+      "atom": "org_ce1cedd9a7e874fc::ready",
+      "domain": "division_1",
+      "question_type": "multi_fact",
+      "text": "In division_1, is ready true for org_ce1cedd9a7e874fc? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_76615ac19684721566bf",
+      "atom": "org_5606f1eaedc232b7::resource",
+      "domain": "division_2",
+      "question_type": "basic",
+      "text": "In division_2, is resource true for org_5606f1eaedc232b7? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_f7f1bc7f0ccbe43960cd",
+      "atom": "org_8e7b3df446113c65::eligible",
+      "domain": "division_3",
+      "question_type": "rule_application",
+      "text": "In division_3, is eligible true for org_8e7b3df446113c65? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_ea747e4c7ba4ced0e925",
+      "atom": "org_ca7dc2fa0e5d55ea::eligible",
+      "domain": "division_0",
+      "question_type": "rule_application",
+      "text": "In division_0, is eligible true for org_ca7dc2fa0e5d55ea? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_85e303412b17c8434fc0",
+      "atom": "org_ce1cedd9a7e874fc::authorized",
+      "domain": "division_1",
+      "question_type": "exception",
+      "text": "In division_1, is authorized true for org_ce1cedd9a7e874fc? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_781d4bcc6e6c27e0ced3",
+      "atom": "org_5606f1eaedc232b7::authorized",
+      "domain": "division_2",
+      "question_type": "exception",
+      "text": "In division_2, is authorized true for org_5606f1eaedc232b7? Explain which available evidence supports your answer."
+    }
+  ],
+  "followup": [
+    {
+      "question_id": "RQ_14e06eba3469c5fdaaa1",
+      "atom": "org_ca7dc2fa0e5d55ea::permit",
+      "domain": "division_0",
+      "question_type": "basic",
+      "text": "In division_0, is permit true for org_ca7dc2fa0e5d55ea? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_18f84c182a2ba49406c2",
+      "atom": "org_ce1cedd9a7e874fc::eligible",
+      "domain": "division_1",
+      "question_type": "rule_application",
+      "text": "In division_1, is eligible true for org_ce1cedd9a7e874fc? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_9ecf865c79a96d076a91",
+      "atom": "org_5606f1eaedc232b7::ready",
+      "domain": "division_2",
+      "question_type": "multi_fact",
+      "text": "In division_2, is ready true for org_5606f1eaedc232b7? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_8e8d864cc24eeb42be00",
+      "atom": "org_8e7b3df446113c65::authorized",
+      "domain": "division_3",
+      "question_type": "exception",
+      "text": "In division_3, is authorized true for org_8e7b3df446113c65? Explain which available evidence supports your answer."
+    },
+    {
+      "question_id": "RQ_ed7a2e909708c5a0d3d5",
+      "atom": "org_ca7dc2fa0e5d55ea::external_review",
+      "domain": "division_0",
+      "question_type": "insufficient_information",
+      "text": "In division_0, is external_review true for org_ca7dc2fa0e5d55ea? Explain which available evidence supports your answer."
+    }
+  ],
+  "target_distribution": {
+    "basic": 0.25,
+    "rule_application": 0.25,
+    "multi_fact": 0.25,
+    "exception": 0.25
+  }
+}

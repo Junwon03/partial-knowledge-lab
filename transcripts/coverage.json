@@ -1,0 +1,32 @@
+{
+  "study1_main": {
+    "rows": 17100,
+    "prompts": 17100,
+    "accepted_responses": 17098
+  },
+  "study1_supplement": {
+    "rows": 2,
+    "prompts": 2,
+    "accepted_responses": 2
+  },
+  "study2_main": {
+    "rows": 1350,
+    "prompts": 1350,
+    "accepted_responses": 1349
+  },
+  "study2_supplement": {
+    "rows": 1,
+    "prompts": 1,
+    "accepted_responses": 1
+  },
+  "study3_main": {
+    "rows": 2592,
+    "prompts": 2592,
+    "accepted_responses": 2590
+  },
+  "study3_supplement": {
+    "rows": 2,
+    "prompts": 2,
+    "accepted_responses": 2
+  }
+}
