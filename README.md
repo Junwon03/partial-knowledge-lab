@@ -51,6 +51,12 @@ The script uses the packaged Study 1 and Study 2 observations for Figure 1, the 
 
 [Study 1 preregistration](registration/study1_preregistration_v3.md) · [Study 2 preregistration](registration/study2_preregistration.md) · [Study 3 preregistration](registration/study3_preregistration.md) · [Archived core results table](results/core_tables.md) · [Main and sensitivity checksums](expected_sections.json) · [Package file hashes](SHA256SUMS)
 
+## Licensing and reuse
+
+- **CC BY 4.0** applies to the author-owned research data, result tables, and figures in `data/`, `world_inputs/`, `results/`, `examples/`, `transcripts/`, and the figure PNGs and PDFs, to the extent Junwon Lee holds the applicable rights.
+- **MIT** applies to the author-owned reproduction code, including the Python analysis and figure-generation scripts and their supporting modules.
+- **Model responses and third-party material** retain their applicable terms. This includes model-generated passages in transcripts and observations, any third-party content, and the font subsets embedded in the figure PDFs. The full scope, font terms, and provider references are in [LICENSES.txt](LICENSES.txt).
+
 ## Provenance
 
 The repository stores the Study 1 main transcript as `transcripts/study1_main.jsonl.gz`. To read its JSONL directly, use `gzip -dc transcripts/study1_main.jsonl.gz`. The release ZIP contains the same transcript as plain JSONL.

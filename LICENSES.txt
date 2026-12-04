@@ -1,0 +1,49 @@
+License and rights notice for The Strange Case of the Perfect Score
+Reproduction package v1.0.0
+
+Archive: Partial_Knowledge_Lab_Reproducibility_v3.zip
+GitHub release: https://github.com/Junwon03/partial-knowledge-lab/releases/tag/v1.0.0
+SHA-256: 3397b494a5fd8358ffcaedb956ab3c062f8ae39213c81250bbb7b14df8d80b87
+
+CC BY 4.0 — Author-owned research data, result tables, and figures
+Junwon Lee licenses the research data, tables, and figures to the extent he holds the applicable rights. This includes the author-owned portions of data/, world_inputs/, results/, examples/, transcripts/ and the PNG and PDF figures in figures/. Model-generated passages, embedded fonts, and other third-party material remain subject to the terms described below.
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+MIT — Author-owned reproduction code
+The MIT license below covers the original Python reproduction and analysis code to the extent Junwon Lee holds the applicable rights. See reproduce.py, flagship_stats.py, the figure-generation scripts in figures/, and the Python modules under evaluation_output_v2/, main_v2/, measurement_audit/, reasoning_lab/, research_api/, scripts/, src/, and study3/. Any independently licensed components retain their applicable terms.
+
+Model-generated research records and third-party material
+The transcripts/ files identify model-generated responses and retain the normalized outputs for reproduction. Model-generated material can also appear in prompts, examples, and analysis inputs. These parts are shared for research reproduction subject to the applicable provider terms and any third-party rights. Uses including competing-model development may be subject to provider restrictions. The responses are research observations and should be verified independently before factual reliance.
+
+OpenAI Services Agreement and Sharing & Publication Policy:
+https://openai.com/policies/services-agreement/
+https://openai.com/policies/sharing-publication-policy/
+Anthropic Commercial Terms of Service:
+https://www.anthropic.com/legal/commercial-terms
+Gemini API Additional Terms and Google APIs Terms of Service:
+https://ai.google.dev/gemini-api/terms
+https://developers.google.com/terms
+
+Third-party materials, including the Times New Roman and Arial Unicode font subsets embedded for document use in the PDF figures, retain their rights holders' terms. Document embedding does not grant rights to extract, install, or redistribute embedded fonts as standalone fonts. See https://learn.microsoft.com/en-us/typography/fonts/font-faq.
+
+MIT License
+
+Copyright (c) 2026 Junwon Lee
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
