@@ -1,8 +1,10 @@
 # The Strange Case of the Perfect Score
 
-Partial Knowledge Lab reproduction package for Studies 1–3. Download the [verified reproduction ZIP](https://github.com/Junwon03/partial-knowledge-lab/releases/download/v1.0.0/Partial_Knowledge_Lab_Reproducibility_v3.zip) from the [v1.0.0 release](https://github.com/Junwon03/partial-knowledge-lab/releases/tag/v1.0.0).
+Partial Knowledge Lab reproduction package for Studies 1–3. Download the [verified reproduction ZIP](releases/Partial_Knowledge_Lab_Reproducibility_v3.zip) from the [v1.0.1 release](https://github.com/Junwon03/partial-knowledge-lab/releases/tag/v1.0.1).
 
 This package covers Study 1 (V3 rerun), Study 2 (Higher-Tier Evaluator Extension), and Study 3 (Identifiability of Performance).
+
+The `releases/` directory contains the checked ZIP from v1.0.0. The v1.0.1 Zenodo source snapshot preserves that ZIP at `releases/Partial_Knowledge_Lab_Reproducibility_v3.zip`. See [package checksums](SHA256SUMS).
 
 ## Reproduce
 

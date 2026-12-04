@@ -1,0 +1,15 @@
+{
+  "title": "The Strange Case of the Perfect Score: Study 1–3 Reproduction Package",
+  "upload_type": "software",
+  "description": "<p>Offline analysis data, code, core result tables, and English figures for Studies 1–3. The release snapshot includes the checked reproduction ZIP at <code>releases/Partial_Knowledge_Lab_Reproducibility_v3.zip</code>, with SHA-256 <code>3397b494a5fd8358ffcaedb956ab3c062f8ae39213c81250bbb7b14df8d80b87</code>.</p><p>The project uses CC BY 4.0 for author-owned research data, result tables, and figures, and MIT for author-owned reproduction code. Model-generated records, third-party material, and embedded font subsets remain subject to their applicable terms. See LICENSES.txt for file-level scope, including the contents of the archived ZIP.</p>",
+  "creators": [
+    {
+      "name": "Lee, Junwon",
+      "affiliation": "Department of Public Policy, Dankook University, Republic of Korea",
+      "orcid": "0009-0008-7951-646X"
+    }
+  ],
+  "version": "1.0.1",
+  "access_right": "open",
+  "license": "MIT"
+}

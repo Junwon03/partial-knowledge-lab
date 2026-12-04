@@ -1,8 +1,11 @@
 License and rights notice for The Strange Case of the Perfect Score
-Reproduction package v1.0.0
+Reproduction ZIP from v1.0.0, archived with v1.0.1
 
 Archive: Partial_Knowledge_Lab_Reproducibility_v3.zip
-GitHub release: https://github.com/Junwon03/partial-knowledge-lab/releases/tag/v1.0.0
+Original release: https://github.com/Junwon03/partial-knowledge-lab/releases/tag/v1.0.0
+Archival release: https://github.com/Junwon03/partial-knowledge-lab/releases/tag/v1.0.1
+Archive path in the v1.0.1 snapshot: releases/Partial_Knowledge_Lab_Reproducibility_v3.zip
+The same file-level terms apply to the corresponding contents inside this ZIP.
 SHA-256: 3397b494a5fd8358ffcaedb956ab3c062f8ae39213c81250bbb7b14df8d80b87
 
 CC BY 4.0 — Author-owned research data, result tables, and figures
